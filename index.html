@@ -26,22 +26,32 @@ h2{font-size:20px;font-weight:650;margin:24px 0 10px}
 .num{font-variant-numeric:tabular-nums}
 .plus{color:var(--c3)}.minus{color:var(--red)}.off{color:var(--mute)}
 
-.dial{background:linear-gradient(#17191e,#0f1014);border:3px solid var(--blue);border-radius:32px;padding:20px;display:grid;gap:16px;justify-items:center;box-shadow:inset 0 1px 0 #ffffff14}
-.dial svg{width:min(230px,64vw);height:auto}
-.now{text-align:center}
-.now b{display:block;font-size:44px;font-weight:700;letter-spacing:-.02em}
-.now span{color:var(--mute);font-size:16px}
-.go{width:100%;min-height:56px;border-radius:16px;background:var(--blue);color:#fff;font-size:18px;font-weight:600}
-.go.on{background:var(--card2);color:var(--ink);box-shadow:inset 0 0 0 2px var(--blue)}
-.bank{margin-top:12px;background:var(--card);border-radius:18px;padding:14px 16px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 12px;align-items:center;width:100%;text-align:start;font-weight:400}
-.bank span{font-size:17px;font-weight:600}
-.bank b{font-size:30px;font-weight:700;grid-row:1/3;grid-column:2}
-.bank small{color:var(--mute);font-size:13px}
-.wk{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}
-.wk button{background:var(--card);border-radius:14px;padding:10px 4px;display:grid;justify-items:center;gap:2px;min-height:76px}
-.wk button small{font-size:13px;color:var(--mute);text-transform:capitalize}
+.hero{background:var(--card);border-radius:24px;padding:16px 16px 6px;display:grid;gap:8px}
+.lab{color:var(--mute);font-size:15px;text-align:center;margin:0}
+.lab b{color:var(--ink)}
+.timer{font-size:58px;font-weight:700;text-align:center;letter-spacing:-.03em;line-height:1}
+.tl{position:relative;height:46px;margin:4px 6px 0}
+.tl i{position:absolute;top:10px;height:14px;border-radius:7px}
+.tl .track{left:0;right:0;background:var(--line)}
+.tl .blk{background:var(--c1)}
+.tl .goal{top:6px;height:22px;border:1.5px dashed var(--sky);border-radius:9px;background:transparent}
+.tl .nw{top:2px;width:2px;height:30px;background:var(--ink);border-radius:1px}
+.tl span{position:absolute;top:30px;font-size:12px;color:var(--mute);transform:translateX(-50%)}
+.go{width:100%;min-height:58px;border-radius:18px;background:var(--blue);color:#fff;font-size:20px;font-weight:650;margin-top:2px}
+.go.sec{background:var(--card2);color:var(--ink);font-size:17px;min-height:52px}
+.alt{color:var(--sky);font-size:15px;font-weight:600;width:100%}
+.wkh{display:flex;justify-content:space-between;align-items:baseline;font-size:15px;color:var(--mute);font-weight:600;margin:16px 4px 8px}
+.wkh b{color:var(--ink)}
+.wk{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px}
+.wk button{background:var(--card);border-radius:14px;padding:6px 2px;display:grid;justify-items:center;gap:0;min-height:58px}
+.wk button small{font-size:13px;color:var(--mute)}
 .wk button b{font-size:17px}
 .wk button.today{box-shadow:inset 0 0 0 2px var(--sky)}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:12px}
+.mini{background:var(--card);border-radius:18px;padding:14px 16px;display:grid;gap:2px;text-align:start;font-weight:400}
+.mini span{font-size:13px;color:var(--mute)}
+.mini b{font-size:24px;font-weight:700;letter-spacing:-.01em}
+.mini small{font-size:13px;color:var(--mute)}
 
 .prog{height:10px;border-radius:5px;background:var(--line);overflow:hidden;display:flex}
 .prog i{display:block;height:100%}
@@ -64,7 +74,8 @@ h2{font-size:20px;font-weight:650;margin:24px 0 10px}
 .cal .full{background:#20435a;color:var(--ink)}.cal .full small{color:var(--c1)}
 .cal .part{background:#4a4231;color:var(--ink)}.cal .part small{color:var(--c2)}
 .cal .abs{background:#2f4429;color:var(--ink)}.cal .abs small{color:var(--c3)}
-.cal .miss{box-shadow:inset 0 0 0 1.5px var(--red)}.cal .miss small{color:var(--red)}
+.cal .miss{box-shadow:inset 0 0 0 1px var(--line)}.cal .miss small{color:var(--mute)}
+.cal .lib{background:transparent;color:var(--mute);box-shadow:inset 0 0 0 1px var(--line)}.cal .lib small{color:var(--mute);font-weight:500}
 .cal .today{outline:2px solid var(--ink);outline-offset:-2px}
 .cal .pre{opacity:.4}
 .legend{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13px;color:var(--mute);margin-top:10px}
@@ -103,8 +114,9 @@ dialog::backdrop{background:#000b}
 .sheet .list{background:var(--card2)}
 .sheet .field input{background:var(--bg)}
 .seg{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);background:var(--card2);border-radius:12px;padding:3px;gap:3px}
-.seg button{border-radius:9px;font-size:15px;font-weight:600;color:var(--mute);min-height:38px;padding:0 2px}
+.seg button{border-radius:9px;font-size:14px;font-weight:600;color:var(--mute);min-height:38px;padding:0 2px}
 .seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.seg.types{grid-auto-flow:row;grid-template-columns:repeat(3,minmax(0,1fr))}
 .shift{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) 36px;gap:8px;align-items:end;padding:8px 12px;border-top:1px solid var(--line)}
 .shift:first-child{border-top:0}
 .shift label{display:grid;gap:2px;font-size:13px;color:var(--mute)}
@@ -133,20 +145,21 @@ dialog::backdrop{background:#000b}
 <body>
 <main>
 <section id="v-oggi">
-  <h1 id="oggiTitle">Oggi</h1>
-  <div class="dial">
-    <svg id="dial" viewBox="0 0 200 200" role="img" aria-label="Quadrante"></svg>
-    <div class="now"><b class="num" id="oggiH">0h 00m</b><span id="oggiSub"></span></div>
+  <h1 id="oggiTitle" style="margin-bottom:12px">Oggi</h1>
+  <div class="hero">
+    <p class="lab" id="hLab"></p>
+    <div class="timer num" id="oggiH">0h 00m</div>
+    <div class="tl" id="tl" aria-hidden="true"></div>
+    <p class="lab" id="hHint"></p>
     <button class="go" id="clk" type="button">Entrata</button>
+    <button class="alt" id="manual" type="button">Inserisci a mano o segna un'assenza</button>
   </div>
-  <button class="bank" id="bankCard" type="button">
-    <span>Banca ore</span><b class="num" id="bankV">0h 00m</b>
-    <small id="bankSub"></small>
-  </button>
-  <h2>Questa settimana</h2>
+  <h2 class="wkh"><span>Questa settimana</span><b class="num" id="wkTot"></b></h2>
   <div class="wk" id="week"></div>
-  <h2 id="oggiMonthT">Questo mese</h2>
-  <div class="sum" id="oggiMonth"></div>
+  <div class="two">
+    <button class="mini" id="monthCard" type="button"><span id="mcT"></span><b class="num" id="mcV"></b><small id="mcS"></small></button>
+    <button class="mini" id="bankCard" type="button"><span>Banca ore</span><b class="num" id="bankV"></b><small id="bankSub"></small></button>
+  </div>
 </section>
 
 <section id="v-mese" hidden>
@@ -161,7 +174,7 @@ dialog::backdrop{background:#000b}
     <span><i style="background:#20435a"></i>ore complete</span>
     <span><i style="background:#4a4231"></i>meno ore</span>
     <span><i style="background:#2f4429"></i>ferie o malattia</span>
-    <span><i style="box-shadow:inset 0 0 0 1.5px var(--red)"></i>da segnare</span>
+    <span><i style="box-shadow:inset 0 0 0 1px var(--mute)"></i>libero, festa o non segnato</span>
   </div>
   <h2>Report del mese</h2>
   <div class="list">
@@ -217,11 +230,12 @@ dialog::backdrop{background:#000b}
   <form class="sheet" id="f">
     <h3 id="fTitle"></h3>
     <p class="sub" id="fSub"></p>
-    <div class="seg" id="fType">
+    <div class="seg types" id="fType">
       <button type="button" data-t="lavoro">Lavoro</button>
       <button type="button" data-t="ferie">Ferie</button>
       <button type="button" data-t="permesso">Permesso</button>
       <button type="button" data-t="malattia">Malattia</button>
+      <button type="button" data-t="libero">Libero</button>
     </div>
     <div id="workBox">
       <div class="seg" id="fMode" style="margin-bottom:10px">
@@ -259,7 +273,7 @@ const cap=s=>s.replace(/^./,c=>c.toUpperCase());
 const dec=m=>(m/60).toFixed(2).replace('.',',');
 const cls=v=>v>0?'plus':v<0?'minus':'';
 const MESI=['gennaio','febbraio','marzo','aprile','maggio','giugno','luglio','agosto','settembre','ottobre','novembre','dicembre'];
-const TIPI={ferie:'Ferie',permesso:'Permesso',malattia:'Malattia'};
+const TIPI={ferie:'Ferie',permesso:'Permesso',malattia:'Malattia',libero:'Libero'};
 
 let entries={},settings={std:4,rate:0,days:[1,2,3,4,5],start:'',pat:''},clock=null,editing=null;
 let view=new Date();view.setDate(1);
@@ -286,18 +300,18 @@ function worked(e){
   for(const x of e.shifts||[]){const s=toMin(x.s),en=toMin(x.e);if(s==null||en==null)continue;t+=en>=s?en-s:en+1440-s}
   return t||(+e.dur||0);
 }
-function absM(e){if(!e?.abs)return 0;return e.abs.t==='permesso'?(+e.abs.m||0):std()}
+function absM(e){if(!e?.abs||e.abs.t==='libero')return 0;return e.abs.t==='permesso'?(+e.abs.m||0):std()}
 const covered=e=>worked(e)+absM(e);
 function startK(){if(settings.start)return settings.start;const ks=Object.keys(entries).sort();return ks[0]||todayK()}
 function isWorkday(d){return(settings.days||[]).includes(d.getDay())&&!holName(key(d))}
-function expected(k){return k>=startK()&&isWorkday(parseKey(k))?std():0}
+function expected(k){return k>=startK()&&isWorkday(parseKey(k))&&entries[k]?.abs?.t!=='libero'?std():0}
 
 function stats(from,to){
-  const t=todayK(),s={exp:0,expTD:0,worked:0,abs:0,cov:0,covTD:0,days:0,miss:0,ferie:0,mal:0,perm:0};
+  const t=todayK(),s={exp:0,expTD:0,worked:0,abs:0,cov:0,covTD:0,days:0,miss:0,ferie:0,mal:0,perm:0,lib:0};
   for(let d=new Date(from);d<=to;d.setDate(d.getDate()+1)){
     const k=key(d),e=entries[k],ex=expected(k),w=worked(e),a=absM(e);
     s.exp+=ex;s.worked+=w;s.abs+=a;s.cov+=w+a;if(w>0)s.days++;
-    if(e?.abs?.t==='ferie')s.ferie++;if(e?.abs?.t==='malattia')s.mal++;if(e?.abs?.t==='permesso')s.perm+=a;
+    if(e?.abs?.t==='ferie')s.ferie++;if(e?.abs?.t==='malattia')s.mal++;if(e?.abs?.t==='libero')s.lib++;if(e?.abs?.t==='permesso')s.perm+=a;
     if(k<t||(k===t&&e)){s.expTD+=ex;s.covTD+=w+a;if(k<t&&ex&&!e)s.miss++}
   }
   s.diff=s.covTD-s.expTD;return s;
@@ -305,51 +319,70 @@ function stats(from,to){
 const monthStats=(y,m)=>stats(new Date(y,m,1),new Date(y,m+1,0));
 function bank(){const s=startK();return s>todayK()?0:stats(parseKey(s),new Date()).diff}
 
-/* quadrante */
+/* giornata di oggi */
 function liveToday(){const now=new Date(),k=key(now);let m=worked(entries[k]);if(clock&&clock.date===k)m+=Math.max(0,now.getHours()*60+now.getMinutes()-toMin(clock.s));return m}
-function drawDial(){
-  const now=new Date(),k=todayK(),m=liveToday()+absM(entries[k]),g=std()||240,f=Math.min(.9999,m/g);
-  const pt=(a,r)=>[100+r*Math.sin(a),100-r*Math.cos(a)];
-  let t='';
-  for(let i=0;i<60;i++){const a=i/60*2*Math.PI,big=i%5===0,[x1,y1]=pt(a,84),[x2,y2]=pt(a,big?72:79);t+=`<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="${big?'#f3f4f6':'#5c626b'}" stroke-width="${big?3:1.4}" stroke-linecap="round"/>`}
-  let arc='';
-  if(f>0){const[x,y]=pt(f*2*Math.PI,94);arc=`<path d="M100 6A94 94 0 ${f>.5?1:0} 1 ${x.toFixed(2)} ${y.toFixed(2)}" fill="none" stroke="#5fa8e8" stroke-width="6" stroke-linecap="round"/>`}
-  const hand=(v,len,w)=>{const[x,y]=pt(v*2*Math.PI,len);return`<line x1="100" y1="100" x2="${x}" y2="${y}" stroke="#eef0f3" stroke-width="${w}" stroke-linecap="round"/>`};
-  $('dial').innerHTML=`<circle cx="100" cy="100" r="94" fill="none" stroke="#24272d" stroke-width="6"/>${arc}${t}${hand((now.getHours()%12+now.getMinutes()/60)/12,44,7)}${hand(now.getMinutes()/60,64,5)}<circle cx="100" cy="100" r="11" fill="#5fa8e8" stroke="#2f55c8" stroke-width="2"/>`;
+function drawHero(){
+  const now=new Date(),k=todayK(),e=entries[k],m=liveToday()+absM(e),g=std(),nowM=now.getHours()*60+now.getMinutes(),hol=holName(k);
+  const shifts=(e?.shifts||[]).map(x=>[toMin(x.s),toMin(x.e)]).filter(x=>x[0]!=null&&x[1]!=null&&x[1]>x[0]);
+  if(clock&&clock.date===k)shifts.push([toMin(clock.s),Math.max(toMin(clock.s),nowM)]);
+  const onlyAbs=e?.abs&&!worked(e)&&!clock;
+  let lab,hint='',goal=null;
+  if(clock){const left=g-m;lab=`In servizio dalle <b>${clock.s}</b>`;
+    if(left>0){goal=[nowM,nowM+left];hint=`Esci alle <b>${hhmm(new Date(now.getTime()+left*60000))}</b> per fare ${hm(g)}`}else hint='Obiettivo raggiunto'}
+  else if(onlyAbs){lab=TIPI[e.abs.t];hint=e.abs.t==='libero'?'Oggi non conta nelle ore previste':e.note?esc(e.note):''}
+  else if(e){lab=m>=g?'Giornata completa':'Segnate oggi';hint=shifts.length?shifts.map(x=>hhmm(new Date(2000,0,1,0,x[0]))+'–'+hhmm(new Date(2000,0,1,0,x[1]))).join(' · '):'Inserite a mano';
+    if(m<g&&expected(k))hint+=` · mancano ${hm(g-m)}`}
+  else if(hol)lab=hol;
+  else if(!isWorkday(now))lab='Giorno libero';
+  else{const ds=toMin(settings.lastS||'09:00');lab='Non ancora segnato';goal=[ds,ds+g];hint=`Orario abituale <b>${hhmm(new Date(2000,0,1,0,ds))}–${hhmm(new Date(2000,0,1,0,ds+g))}</b>`}
+  $('hLab').innerHTML=lab;$('hHint').innerHTML=hint;$('hHint').hidden=!hint;
   $('oggiH').textContent=hm(m);
-  const left=std()-m,hol=holName(k);
-  let sub;
-  if(clock)sub=`Entrata alle ${clock.s} · `+(left>0?`mancano ${hm(left)}`:'obiettivo raggiunto');
-  else if(entries[k]?.abs&&!worked(entries[k]))sub=TIPI[entries[k].abs.t];
-  else if(hol)sub=hol;
-  else if(!isWorkday(new Date()))sub='Giorno libero';
-  else sub=`di ${hm(std())}`;
-  $('oggiSub').textContent=sub;
-  $('clk').textContent=clock?'Uscita':'Entrata';$('clk').classList.toggle('on',!!clock);
+  // linea della giornata
+  const pts=[...shifts.flat(),...(goal||[])];
+  if(onlyAbs||!pts.length){$('tl').hidden=true}
+  else{
+    let lo=Math.floor(Math.min(...pts)/60)-1,hi=Math.ceil(Math.max(...pts,clock?nowM:0)/60)+1;
+    while(hi-lo<6){hi++;if(hi-lo<6)lo--}lo=Math.max(0,lo);hi=Math.min(24,hi);
+    const x=v=>((v/60-lo)/(hi-lo)*100).toFixed(2)+'%',w=(a,b)=>((b-a)/60/(hi-lo)*100).toFixed(2)+'%',step=hi-lo>9?2:1;
+    let t='<i class="track"></i>';
+    if(goal)t+=`<i class="goal" style="left:${x(goal[0])};width:${w(goal[0],goal[1])}"></i>`;
+    for(const[a,b]of shifts)t+=`<i class="blk" style="left:${x(a)};width:max(14px,${w(a,b)})"></i>`;
+    if(nowM>lo*60&&nowM<hi*60)t+=`<i class="nw" style="left:${x(nowM)}"></i>`;
+    for(let h=lo;h<=hi;h+=step)t+=`<span style="left:${x(h*60)}">${h}</span>`;
+    $('tl').innerHTML=t;$('tl').hidden=false;
+  }
+  $('clk').textContent=clock?'Uscita':e&&!onlyAbs?'Timbra di nuovo':'Entrata';
+  $('clk').classList.toggle('sec',!clock&&!!e);
+  $('clk').hidden=onlyAbs;
+  $('manual').textContent=e?'Modifica la giornata':"Inserisci a mano o segna un'assenza";
 }
 
 /* render */
 function sumBox(s){
   const max=Math.max(s.exp,s.cov,1),rate=+settings.rate||0;
-  const info=[s.days+(s.days===1?' giorno lavorato':' giorni lavorati'),s.ferie?s.ferie+' ferie':'',s.mal?s.mal+' malattia':'',s.perm?hm(s.perm)+' permessi':'',rate&&s.worked?eur(s.worked/60*rate)+' lordi':''].filter(Boolean).join(' · ');
+  const info=[s.days+(s.days===1?' giorno lavorato':' giorni lavorati'),s.ferie?s.ferie+' ferie':'',s.mal?s.mal+' malattia':'',s.lib?s.lib+(s.lib===1?' giorno libero':' giorni liberi'):'',s.perm?hm(s.perm)+' permessi':'',rate&&s.worked?eur(s.worked/60*rate)+' lordi':''].filter(Boolean).join(' · ');
   return`<div class="row3">
     <div><span>Fatte</span><b class="num">${hm(s.cov)}</b></div>
     <div><span>Previste</span><b class="num">${hm(s.exp)}</b></div>
     <div><span>Saldo</span><b class="num ${cls(s.diff)}">${sign(s.diff)}</b></div></div>
   <div class="prog"><i style="width:${s.worked/max*100}%;background:var(--c1)"></i><i style="width:${s.abs/max*100}%;background:var(--c3)"></i></div>
-  <p>${info}${s.miss?` · <span class="minus">${s.miss} ${s.miss===1?'giorno':'giorni'} da segnare</span>`:''}</p>`;
+  <p>${info}</p>`;
 }
 function render(){
   const now=new Date(),tk=todayK();
   $('oggiTitle').textContent=cap(now.toLocaleDateString('it-IT',{weekday:'long',day:'numeric',month:'long'}));
   const b=bank();
   $('bankV').textContent=sign(b);$('bankV').className='num '+cls(b);
-  $('bankSub').textContent='dal '+parseKey(startK()).toLocaleDateString('it-IT',{day:'numeric',month:'long',year:'numeric'});
+  $('bankSub').textContent='dal '+parseKey(startK()).toLocaleDateString('it-IT',{day:'numeric',month:'short'});
   const mon=new Date(now);mon.setDate(now.getDate()-((now.getDay()+6)%7));
-  $('week').innerHTML=Array.from({length:5},(_,i)=>{const d=new Date(mon);d.setDate(mon.getDate()+i);const k=key(d),e=entries[k],c=covered(e),hol=holName(k);
-    return`<button type="button" data-k="${k}" class="${k===tk?'today':''}"><small>${d.toLocaleDateString('it-IT',{weekday:'short'}).replace('.','')} ${d.getDate()}</small><b class="num">${e?short(c):hol?'—':'·'}</b><small>${hol?'festa':e?.abs?TIPI[e.abs.t].toLowerCase():''}</small></button>`}).join('');
-  $('oggiMonthT').textContent=cap(MESI[now.getMonth()]);
-  $('oggiMonth').innerHTML=sumBox(monthStats(now.getFullYear(),now.getMonth()));
+  let wkW=0,wkE=0;
+  $('week').innerHTML=Array.from({length:5},(_,i)=>{const d=new Date(mon);d.setDate(mon.getDate()+i);const k=key(d),e=entries[k],c=k===tk?liveToday()+absM(e):covered(e),hol=holName(k);wkW+=c;wkE+=expected(k);
+    const lb=e?.abs&&!worked(e)?TIPI[e.abs.t].slice(0,3).toLowerCase():c?short(c):hol?'festa':'·';
+    return`<button type="button" data-k="${k}" class="${k===tk?'today':''}"><small>${d.toLocaleDateString('it-IT',{weekday:'short'}).replace('.','')}</small><b class="num">${lb}</b></button>`}).join('');
+  $('wkTot').innerHTML=`${hm(wkW)} <span class="off">/ ${short(wkE)}</span>`;
+  const cm=monthStats(now.getFullYear(),now.getMonth());
+  $('mcT').textContent=cap(MESI[now.getMonth()]);$('mcV').textContent=hm(cm.cov);
+  $('mcS').innerHTML=`saldo <span class="${cls(cm.diff)}">${sign(cm.diff)}</span>`;
 
   const y=view.getFullYear(),mo=view.getMonth();
   $('mTitle').textContent=MESI[mo]+' '+y;
@@ -360,7 +393,7 @@ function render(){
     const d=new Date(y,mo,i),k=key(d),e=entries[k],w=worked(e),c=covered(e),hol=holName(k),ex=expected(k),cl=[];
     let lab='';
     if(hol){cl.push('hol');lab='festa'}else if(!isWorkday(d))cl.push('we');
-    if(e){const onlyAbs=e.abs&&!w;lab=onlyAbs?TIPI[e.abs.t].slice(0,3).toLowerCase():short(c);cl.push(onlyAbs?'abs':c>=std()?'full':'part')}
+    if(e){const onlyAbs=e.abs&&!w;lab=onlyAbs?TIPI[e.abs.t].slice(0,3).toLowerCase():short(c);cl.push(onlyAbs?(e.abs.t==='libero'?'lib':'abs'):c>=std()?'full':'part')}
     else if(ex&&k<tk){cl.push('miss');lab='—'}
     if(k<sk&&!e)cl.push('pre');
     if(k===tk)cl.push('today');
@@ -382,7 +415,7 @@ function render(){
   $('startHint').textContent=settings.start?'':'Il saldo parte dal primo giorno che hai segnato. Cambia la data se vuoi partire da un altro giorno.';
   $('s-pat').value=settings.pat?now.getFullYear()+settings.pat.slice(4):'';
   $('s-days').innerHTML=[1,2,3,4,5,6,0].map(d=>`<button type="button" data-d="${d}" aria-pressed="${settings.days.includes(d)}" aria-label="${['domenica','lunedì','martedì','mercoledì','giovedì','venerdì','sabato'][d]}">${'DLMMGVS'[d]}</button>`).join('');
-  bkInfo();drawDial();
+  bkInfo();drawHero();
 }
 
 /* foglio modifica */
@@ -394,7 +427,7 @@ function shiftRow(s='',e=''){
   r.querySelector('button').onclick=()=>{r.remove();if(!$('shifts').children.length)shiftRow();calc()};
   $('shifts').append(r);
 }
-function setType(t){fType=t;for(const b of $('fType').children)b.setAttribute('aria-pressed',b.dataset.t===t);$('workBox').hidden=t==='ferie'||t==='malattia';$('permBox').hidden=t!=='permesso';calc()}
+function setType(t){fType=t;for(const b of $('fType').children)b.setAttribute('aria-pressed',b.dataset.t===t);$('workBox').hidden=t==='ferie'||t==='malattia'||t==='libero';$('permBox').hidden=t!=='permesso';calc()}
 function setMode(m){fMode=m;for(const b of $('fMode').children)b.setAttribute('aria-pressed',b.dataset.m===m);$('shifts').hidden=$('addShift').hidden=m!=='t';$('durBox').hidden=m!=='d';calc()}
 $('fType').onclick=ev=>{const b=ev.target.closest('[data-t]');if(b)setType(b.dataset.t)};
 $('fMode').onclick=ev=>{const b=ev.target.closest('[data-m]');if(b)setMode(b.dataset.m)};
@@ -407,7 +440,7 @@ function readForm(){
   if(fType!=='lavoro')e.abs=fType==='permesso'?{t:'permesso',m:Math.round((+$('f-perm').value||0)*60)}:{t:fType};
   return e;
 }
-function calc(){if(!editing)return;const e=readForm(),c=covered(e),ex=expected(editing);$('f-tot').textContent=hm(c);$('f-diff').textContent=ex&&c!==ex?sign(c-ex)+' rispetto a '+hm(ex):''}
+function calc(){if(!editing)return;const e=readForm(),c=covered(e),ex=isWorkday(parseKey(editing))?std():0,lib=fType==='libero';$('f-tot').hidden=lib;$('f-tot').textContent=hm(c);$('f-diff').textContent=lib?'Non conta nelle ore previste: il saldo non scende':ex&&c!==ex?sign(c-ex)+' rispetto a '+hm(ex):''}
 function openDay(k){
   editing=k;const e=entries[k],d=parseKey(k),hol=holName(k);
   $('fTitle').textContent=cap(d.toLocaleDateString('it-IT',{weekday:'long',day:'numeric',month:'long',year:'numeric'}));
@@ -455,6 +488,8 @@ $('yPrev').onclick=()=>{yearView--;render()};
 $('yNext').onclick=()=>{yearView++;render()};
 $('ylist').onclick=ev=>{const b=ev.target.closest('[data-m]');if(!b)return;view=new Date(yearView,+b.dataset.m,1);render();show('mese')};
 $('bankCard').onclick=()=>{yearView=new Date().getFullYear();render();show('anno')};
+$('monthCard').onclick=()=>{view=new Date();view.setDate(1);render();show('mese')};
+$('manual').onclick=()=>openDay(todayK());
 
 /* impostazioni */
 let sT;
@@ -514,7 +549,7 @@ $('bkFile').onchange=async ev=>{
   catch{bkNote='File non valido. ';bkInfo()}
 };
 
-setInterval(drawDial,30000);
+setInterval(()=>{if(clock)render();else drawHero()},30000);
 render();
 if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
 }
