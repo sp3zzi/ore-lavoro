@@ -12,14 +12,14 @@ App personale di Andrea per segnare le ore di un lavoro part time. Rispondi in i
 ## Regole del contratto
 - Lunedì–venerdì, 4 ore al giorno.
 - Festivi italiani esclusi in automatico (Pasquetta calcolata); il santo patrono si imposta nelle Impostazioni.
-- Banca ore progressiva dal giorno di partenza (3 novembre 2026, primo giorno importato).
+- Banca ore progressiva dal giorno di partenza (impostato da Andrea al 30 novembre 2026).
 
 ## Funzioni attuali
 - Home: riquadro della giornata con timer live, linea oraria (fascia abituale tratteggiata, ora attuale), "Esci alle … per fare 4h"; pulsante Entrata/Uscita; sotto settimana lun–ven e riquadri Mese e Banca ore.
 - Timbratura entrata/uscita, oppure orari o solo il totale ore inseriti a mano.
-- Monte ore mensile: Fatte / Previste / Saldo, con segnalazione dei giorni lavorativi non segnati.
-- Banca ore nella schermata Oggi (tocco → vista Anno).
-- Calendario del mese: blu = 4h complete, sabbia = meno ore, verde = ferie/malattia, bordo rosso = da segnare.
+- Monte ore mensile: Fatte / Previste / Saldo.
+- Riquadro Banca ore nella Home (tocco → vista Anno), riquadro Mese (tocco → calendario).
+- Calendario del mese: blu = 4h complete, sabbia = meno ore, verde = ferie/malattia, bordino grigio = libero, festa o non segnato.
 - Vista Anno mese per mese; tipi di giornata Lavoro, Ferie, Permesso (a ore), Malattia, Libero (non conta nelle previste).
 - Nessun avviso rosso per i giorni non segnati (scelta di Andrea): solo un bordino grigio nel calendario.
 - Report del mese stampabile/PDF, export CSV/Excel, backup e importazione JSON.
